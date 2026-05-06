@@ -3,7 +3,7 @@
 
 *Turning repetitive manual work into scalable, reliable automation.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/karina-carmin-viñas-2bb251158)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karina_milagros18@hotmail.com)
 [![Location](https://img.shields.io/badge/Lima%2C%20Peru-grey?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
